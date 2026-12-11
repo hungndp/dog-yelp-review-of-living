@@ -5,7 +5,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const review =
-  "★★★★☆ Would renew for the hand management sleeps with on my ribs, but Dave next door's 5:30 fence sausage costs a star: he confiscates half, then eats it standing at the fridge.";
+  "★★★★☆ Would renew for management sleeping with one hand on my ribs, but Dave's 5:30 fence sausage costs a star: management confiscates half, then eats it standing at the fridge.";
 
 const charCount = [...review].length;
 if (charCount < 1 || charCount > 199 || review.trim().length === 0) {
